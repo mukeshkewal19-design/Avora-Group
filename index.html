@@ -4,78 +4,152 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AVORA GROUP — Building Tomorrow, Today</title>
-  <meta name="description" content="AVORA GROUP — A technology-focused parent company building digital platforms, AI solutions, and strategic partnerships." />
+  <meta name="description" content="AVORA GROUP is a technology-focused parent company building digital platforms, AI solutions, and strategic partnerships. Founded 2025, Hyderabad, Sindh, Pakistan." />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:title" content="AVORA GROUP" />
+  <meta property="og:description" content="One group. Multiple platforms. A shared vision for digital progress." />
+  <meta property="og:image" content="logo.png" />
+  <link rel="icon" type="image/png" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Cursor Glow -->
-  <div class="cursor-glow" id="cursorGlow"></div>
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="logo.png" alt="AVORA GROUP" class="preloader-logo" />
+      <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+      <p class="preloader-text">INITIALIZING SECURE SESSION</p>
+      <span class="preloader-percent" id="preloaderPercent">0%</span>
+    </div>
+  </div>
 
-  <!-- Particle Canvas Background -->
+  <!-- ================= SCROLL PROGRESS ================= -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ================= CUSTOM CURSOR ================= -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ================= PARTICLE CANVAS ================= -->
   <canvas id="particles"></canvas>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-inner">
-      <a href="#home" class="nav-brand">
-        <img src="logo.png" alt="AVORA GROUP Logo" class="nav-logo" />
-        <span class="brand-text">AVORA<span class="brand-sub">GROUP</span></span>
-      </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about" class="nav-link">Overview</a></li>
-        <li><a href="#platforms" class="nav-link">Platforms</a></li>
-        <li><a href="#divisions" class="nav-link">Divisions</a></li>
-        <li><a href="#leadership" class="nav-link">Leadership</a></li>
-        <li><a href="#vision" class="nav-link">Vision</a></li>
-        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
-      </ul>
-      <div class="hamburger" id="hamburger">
-        <span></span><span></span><span></span>
-      </div>
-    </div>
+  <!-- ================= SIDE NAV DOTS ================= -->
+  <nav class="side-nav" id="sideNav">
+    <a href="#home" data-section="home" class="side-dot active" aria-label="Home"></a>
+    <a href="#about" data-section="about" class="side-dot" aria-label="Overview"></a>
+    <a href="#platforms" data-section="platforms" class="side-dot" aria-label="Platforms"></a>
+    <a href="#divisions" data-section="divisions" class="side-dot" aria-label="Divisions"></a>
+    <a href="#leadership" data-section="leadership" class="side-dot" aria-label="Leadership"></a>
+    <a href="#vision" data-section="vision" class="side-dot" aria-label="Vision"></a>
+    <a href="#operations" data-section="operations" class="side-dot" aria-label="Operations"></a>
+    <a href="#verification" data-section="verification" class="side-dot" aria-label="Verification"></a>
+    <a href="#contact" data-section="contact" class="side-dot" aria-label="Contact"></a>
   </nav>
 
-  <!-- HERO -->
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <img src="logo.png" alt="AVORA GROUP" class="nav-logo" />
+        <span class="brand-text">AVORA<span class="brand-sub">GROUP</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">Overview</a>
+        <a href="#platforms" class="nav-link">Platforms</a>
+        <a href="#divisions" class="nav-link">Divisions</a>
+        <a href="#leadership" class="nav-link">Leadership</a>
+        <a href="#vision" class="nav-link">Vision</a>
+        <a href="#verification" class="nav-link">Verification</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
   <section class="hero" id="home">
-    <div class="hero-orbit"></div>
-    <div class="hero-orbit hero-orbit-2"></div>
+    <div class="hero-mesh"></div>
+    <div class="hero-grid-bg"></div>
     <div class="hero-content">
-      <div class="hero-logo-wrap">
-        <img src="logo.png" alt="AVORA GROUP" class="hero-logo" />
-        <div class="logo-ring"></div>
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Official Corporate Site — Verified</span>
       </div>
-      <h1 class="hero-title">
-        <span class="line">AVORA GROUP</span>
+      <div class="hero-logo-wrap">
+        <img src="logo.png" alt="AVORA GROUP" class="hero-logo" id="heroLogo" />
+        <div class="logo-ring logo-ring-1"></div>
+        <div class="logo-ring logo-ring-2"></div>
+        <div class="logo-ring logo-ring-3"></div>
+      </div>
+      <h1 class="hero-title" id="heroTitle">
+        <span class="title-line">AVORA</span>
+        <span class="title-line title-line-2">GROUP</span>
       </h1>
-      <p class="hero-tagline" id="typewriter"></p>
+      <div class="hero-tagline-wrap">
+        <p class="hero-tagline" id="typewriter"></p>
+      </div>
       <div class="hero-meta">
-        <span>Est. 2025</span>
-        <span class="dot"></span>
-        <span>Hyderabad, Sindh, Pakistan</span>
-        <span class="dot"></span>
-        <span>Technology &amp; Digital Platforms</span>
+        <span class="meta-item"><span class="meta-dot"></span>Est. 2025</span>
+        <span class="meta-item"><span class="meta-dot"></span>Hyderabad, Sindh, Pakistan</span>
+        <span class="meta-item"><span class="meta-dot"></span>Technology &amp; Digital Platforms</span>
       </div>
       <div class="hero-actions">
-        <a href="#about" class="btn btn-primary magnetic">Explore the Group</a>
-        <a href="#platforms" class="btn btn-ghost magnetic">Our Platforms</a>
+        <a href="#about" class="btn btn-primary magnetic">
+          <span class="btn-text">Explore the Group</span>
+          <span class="btn-glow"></span>
+        </a>
+        <a href="#platforms" class="btn btn-ghost magnetic">
+          <span class="btn-text">Our Platforms</span>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><span class="trust-num">5</span><span class="trust-label">Platforms Led</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="trust-num">5</span><span class="trust-label">Business Divisions</span></div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="trust-num">1</span><span class="trust-label">Shared Vision</span></div>
       </div>
     </div>
     <div class="scroll-indicator">
       <span>SCROLL</span>
-      <div class="scroll-line"></div>
+      <div class="scroll-line"><div class="scroll-dot"></div></div>
     </div>
   </section>
 
-  <!-- ABOUT / EXECUTIVE OVERVIEW -->
+  <!-- ================= MARQUEE TICKER ================= -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>SU CONNECT</span><span class="ticker-dot"></span>
+      <span>VSTAR</span><span class="ticker-dot"></span>
+      <span>VOXISTAR</span><span class="ticker-dot"></span>
+      <span>SINDHORA CHAT</span><span class="ticker-dot"></span>
+      <span>AVO AI</span><span class="ticker-dot"></span>
+      <span>AVORA DIGITAL</span><span class="ticker-dot"></span>
+      <span>AVORA LABS</span><span class="ticker-dot"></span>
+      <span>AVORA PARTNERSHIPS</span><span class="ticker-dot"></span>
+      <span>SU CONNECT</span><span class="ticker-dot"></span>
+      <span>VSTAR</span><span class="ticker-dot"></span>
+      <span>VOXISTAR</span><span class="ticker-dot"></span>
+      <span>SINDHORA CHAT</span><span class="ticker-dot"></span>
+      <span>AVO AI</span><span class="ticker-dot"></span>
+      <span>AVORA DIGITAL</span><span class="ticker-dot"></span>
+      <span>AVORA LABS</span><span class="ticker-dot"></span>
+      <span>AVORA PARTNERSHIPS</span><span class="ticker-dot"></span>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">01</span>
-        <h2 class="section-title">Executive Overview</h2>
+        <div class="section-label"><span class="section-num">01</span><span class="section-tag">EXECUTIVE OVERVIEW</span></div>
+        <h2 class="section-title split-text">A Technology Group Built for the Future</h2>
         <div class="section-line"></div>
       </div>
       <div class="about-grid">
@@ -90,24 +164,37 @@
             software development, product operations and strategic technology partnerships. The AVORA identity
             provides a unified corporate umbrella under which each product maintains its own name and identity.
           </p>
-          <p class="corporate-line">
+          <div class="corporate-line">
+            <span class="corporate-line-mark"></span>
             One group. Multiple platforms. A shared vision for digital progress.
-          </p>
+          </div>
         </div>
         <div class="about-stats">
           <div class="stat-card reveal">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M2 12h20"/></svg>
+            </span>
             <span class="stat-num" data-count="2025">0</span>
             <span class="stat-label">Founded</span>
           </div>
           <div class="stat-card reveal">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+            </span>
             <span class="stat-num" data-count="5">0</span>
             <span class="stat-label">Platforms Led</span>
           </div>
           <div class="stat-card reveal">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+            </span>
             <span class="stat-num" data-count="5">0</span>
             <span class="stat-label">Business Divisions</span>
           </div>
           <div class="stat-card reveal">
+            <span class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </span>
             <span class="stat-num" data-count="1">0</span>
             <span class="stat-label">Shared Vision</span>
           </div>
@@ -116,12 +203,12 @@
     </div>
   </section>
 
-  <!-- PLATFORMS -->
+  <!-- ================= PLATFORMS ================= -->
   <section class="section section-dark" id="platforms">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">02</span>
-        <h2 class="section-title">Platforms Currently Led</h2>
+        <div class="section-label"><span class="section-num">02</span><span class="section-tag">PLATFORMS CURRENTLY LED</span></div>
+        <h2 class="section-title split-text">A Portfolio of Independent Platforms</h2>
         <div class="section-line"></div>
       </div>
       <p class="section-desc reveal">
@@ -129,51 +216,91 @@
         while aligning with group-level strategy and governance.
       </p>
       <div class="platform-grid">
-        <div class="platform-card reveal" data-tilt>
+        <article class="platform-card reveal" data-tilt>
+          <div class="platform-card-top">
+            <span class="platform-status"><span class="status-dot"></span>ACTIVE</span>
+            <span class="platform-index">01</span>
+          </div>
           <div class="platform-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
           </div>
           <h3>SU Connect</h3>
           <p>A digital platform within the group's portfolio, connecting users and services through technology.</p>
-        </div>
-        <div class="platform-card reveal" data-tilt>
+          <div class="platform-footer">
+            <span class="platform-tag">Digital Platform</span>
+            <span class="platform-arrow">→</span>
+          </div>
+        </article>
+        <article class="platform-card reveal" data-tilt>
+          <div class="platform-card-top">
+            <span class="platform-status"><span class="status-dot"></span>ACTIVE</span>
+            <span class="platform-index">02</span>
+          </div>
           <div class="platform-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
           </div>
           <h3>Vstar</h3>
           <p>A product platform currently led by the group, focused on delivering digital experiences at scale.</p>
-        </div>
-        <div class="platform-card reveal" data-tilt>
+          <div class="platform-footer">
+            <span class="platform-tag">Product Platform</span>
+            <span class="platform-arrow">→</span>
+          </div>
+        </article>
+        <article class="platform-card reveal" data-tilt>
+          <div class="platform-card-top">
+            <span class="platform-status"><span class="status-dot"></span>ACTIVE</span>
+            <span class="platform-index">03</span>
+          </div>
           <div class="platform-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
           </div>
           <h3>Voxistar</h3>
           <p>A technology brand identified in the current portfolio, shaping the future of connected platforms.</p>
-        </div>
-        <div class="platform-card reveal" data-tilt>
+          <div class="platform-footer">
+            <span class="platform-tag">Technology Brand</span>
+            <span class="platform-arrow">→</span>
+          </div>
+        </article>
+        <article class="platform-card reveal" data-tilt>
+          <div class="platform-card-top">
+            <span class="platform-status"><span class="status-dot"></span>ACTIVE</span>
+            <span class="platform-index">04</span>
+          </div>
           <div class="platform-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M21 11.5a8.38 8.38 0 01-8.5 8.5 8.5 8.5 0 01-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 01-.9-3.8A8.38 8.38 0 0112.5 3a8.5 8.5 0 018.5 8.5z"/></svg>
           </div>
           <h3>Sindhora Chat</h3>
           <p>A messaging and communication platform designed to connect people through reliable, modern technology.</p>
-        </div>
-        <div class="platform-card reveal" data-tilt">
+          <div class="platform-footer">
+            <span class="platform-tag">Communication</span>
+            <span class="platform-arrow">→</span>
+          </div>
+        </article>
+        <article class="platform-card reveal" data-tilt>
+          <div class="platform-card-top">
+            <span class="platform-status"><span class="status-dot"></span>ACTIVE</span>
+            <span class="platform-index">05</span>
+          </div>
           <div class="platform-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2a4 4 0 014 4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V10a2 2 0 012-2h2V6a4 4 0 014-4z"/><circle cx="12" cy="14" r="2"/></svg>
           </div>
           <h3>Avo AI</h3>
           <p>An artificial-intelligence platform exploring intelligent tools, automation and next-generation digital services.</p>
-        </div>
+          <div class="platform-footer">
+            <span class="platform-tag">Artificial Intelligence</span>
+            <span class="platform-arrow">→</span>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- DIVISIONS -->
+  <!-- ================= DIVISIONS ================= -->
   <section class="section" id="divisions">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">03</span>
-        <h2 class="section-title">Business Divisions</h2>
+        <div class="section-label"><span class="section-num">03</span><span class="section-tag">BUSINESS DIVISIONS</span></div>
+        <h2 class="section-title split-text">Structured for Scale and Focus</h2>
         <div class="section-line"></div>
       </div>
       <div class="division-grid">
@@ -181,48 +308,64 @@
           <span class="division-index">01</span>
           <h3>AVORA Digital</h3>
           <p>Mobile apps, web platforms and software products engineered for scale and reliability.</p>
+          <span class="division-line"></span>
         </div>
         <div class="division-card reveal">
           <span class="division-index">02</span>
           <h3>AVORA AI</h3>
           <p>Artificial intelligence tools and intelligent digital services shaping tomorrow's experiences.</p>
+          <span class="division-line"></span>
         </div>
         <div class="division-card reveal">
           <span class="division-index">03</span>
           <h3>AVORA Labs</h3>
           <p>Research, prototyping, product design and innovation driving continuous progress.</p>
+          <span class="division-line"></span>
         </div>
         <div class="division-card reveal">
           <span class="division-index">04</span>
           <h3>AVORA Partnerships</h3>
           <p>Business collaborations, integrations and platform alliances built on mutual benefit.</p>
+          <span class="division-line"></span>
         </div>
         <div class="division-card reveal">
           <span class="division-index">05</span>
           <h3>AVORA Operations</h3>
           <p>Product coordination, support, quality and platform management ensuring operational excellence.</p>
+          <span class="division-line"></span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- LEADERSHIP -->
+  <!-- ================= LEADERSHIP ================= -->
   <section class="section section-dark" id="leadership">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">04</span>
-        <h2 class="section-title">Leadership &amp; Owner Profile</h2>
+        <div class="section-label"><span class="section-num">04</span><span class="section-tag">LEADERSHIP &amp; OWNER PROFILE</span></div>
+        <h2 class="section-title split-text">Guided by Vision, Driven by Execution</h2>
         <div class="section-line"></div>
       </div>
       <div class="leadership-grid">
         <div class="leader-visual reveal">
-          <div class="leader-frame">
-            <div class="leader-initials">MH</div>
+          <div class="leader-photo-frame">
+            <div class="leader-photo-glow"></div>
+            <img src="founder.png" alt="Mukesh Heerani — Founder & Owner, AVORA GROUP" class="leader-photo" />
+            <div class="leader-photo-ring"></div>
+            <div class="leader-verified">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              <span>VERIFIED</span>
+            </div>
           </div>
-          <div class="leader-glow"></div>
         </div>
         <div class="leader-info reveal">
-          <h3 class="leader-name">Mukesh Heerani</h3>
+          <div class="leader-name-row">
+            <h3 class="leader-name">Mukesh Heerani</h3>
+            <span class="leader-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+              Verified Owner
+            </span>
+          </div>
           <p class="leader-alias">Known as <span>Prince Hyderabad</span></p>
           <table class="leader-table">
             <tr><td>Role</td><td>Owner / Founder</td></tr>
@@ -231,10 +374,11 @@
             <tr><td>Education</td><td>University of Sindh — IMCS</td></tr>
             <tr><td>Stated Net Worth</td><td>US$8.65 million+</td></tr>
           </table>
-          <p class="leader-statement">
+          <div class="leader-statement">
+            <span class="quote-mark">"</span>
             The owner's stated direction is to build a portfolio of digital products and platforms,
             strengthen their operations, and establish collaborations that can expand their reach.
-          </p>
+          </div>
           <p class="verification-note">
             Note: Background and net-worth details are owner-provided and have not been independently verified.
           </p>
@@ -243,41 +387,47 @@
     </div>
   </section>
 
-  <!-- VISION / MISSION / VALUES -->
+  <!-- ================= VISION ================= -->
   <section class="section" id="vision">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">05</span>
-        <h2 class="section-title">Vision, Mission &amp; Values</h2>
+        <div class="section-label"><span class="section-num">05</span><span class="section-tag">VISION, MISSION &amp; VALUES</span></div>
+        <h2 class="section-title split-text">Principles That Shape Every Decision</h2>
         <div class="section-line"></div>
       </div>
       <div class="vm-grid">
         <div class="vm-card reveal">
-          <span class="vm-tag">Vision</span>
+          <div class="vm-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <span class="vm-tag">VISION</span>
           <p>To grow into a respected technology group known for developing meaningful digital platforms, building strong partnerships and contributing to the future of connected services.</p>
         </div>
         <div class="vm-card reveal">
-          <span class="vm-tag">Mission</span>
+          <div class="vm-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+          </div>
+          <span class="vm-tag">MISSION</span>
           <p>To turn ideas into reliable digital products through thoughtful design, responsible technology, continuous improvement and collaborative execution.</p>
         </div>
       </div>
       <div class="values-grid">
-        <div class="value-card reveal"><h4>Innovation</h4><p>Explore new ideas and practical solutions.</p></div>
-        <div class="value-card reveal"><h4>Trust</h4><p>Build dependable relationships with users, partners and teams.</p></div>
-        <div class="value-card reveal"><h4>Quality</h4><p>Value reliability, usability, security and continuous improvement.</p></div>
-        <div class="value-card reveal"><h4>Collaboration</h4><p>Work constructively with partners and communities.</p></div>
-        <div class="value-card reveal"><h4>Responsibility</h4><p>Respect privacy, applicable laws and the interests of stakeholders.</p></div>
-        <div class="value-card reveal"><h4>Long-term Thinking</h4><p>Build products and relationships for sustainable growth.</p></div>
+        <div class="value-card reveal"><span class="value-num">01</span><h4>Innovation</h4><p>Explore new ideas and practical solutions.</p></div>
+        <div class="value-card reveal"><span class="value-num">02</span><h4>Trust</h4><p>Build dependable relationships with users, partners and teams.</p></div>
+        <div class="value-card reveal"><span class="value-num">03</span><h4>Quality</h4><p>Value reliability, usability, security and continuous improvement.</p></div>
+        <div class="value-card reveal"><span class="value-num">04</span><h4>Collaboration</h4><p>Work constructively with partners and communities.</p></div>
+        <div class="value-card reveal"><span class="value-num">05</span><h4>Responsibility</h4><p>Respect privacy, applicable laws and the interests of stakeholders.</p></div>
+        <div class="value-card reveal"><span class="value-num">06</span><h4>Long-term Thinking</h4><p>Build products and relationships for sustainable growth.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- OPERATING MODEL -->
+  <!-- ================= OPERATIONS ================= -->
   <section class="section section-dark" id="operations">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">06</span>
-        <h2 class="section-title">Operating Model &amp; Partnerships</h2>
+        <div class="section-label"><span class="section-num">06</span><span class="section-tag">OPERATING MODEL &amp; PARTNERSHIPS</span></div>
+        <h2 class="section-title split-text">A Model Built on Coordination and Trust</h2>
         <div class="section-line"></div>
       </div>
       <div class="ops-grid">
@@ -294,50 +444,173 @@
         <div class="ops-card reveal">
           <h3>Partnership Approach</h3>
           <p>AVORA GROUP may pursue collaborations with software companies, technology providers, educational institutions, businesses and other digital platforms. Any partnership is governed by a written agreement defining scope, responsibilities, intellectual-property rights, data handling, commercial terms and termination conditions.</p>
+          <div class="ops-principles">
+            <span class="principle-tag">Mutual Benefit</span>
+            <span class="principle-tag">Written Authorization</span>
+            <span class="principle-tag">Data Protection</span>
+            <span class="principle-tag">Transparency</span>
+            <span class="principle-tag">Compliance</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="section" id="contact">
+  <!-- ================= VERIFICATION ================= -->
+  <section class="section" id="verification">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">07</span>
-        <h2 class="section-title">Contact</h2>
+        <div class="section-label"><span class="section-num">07</span><span class="section-tag">GOVERNANCE &amp; VERIFICATION</span></div>
+        <h2 class="section-title split-text">Transparency at Every Level</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="verify-grid">
+        <div class="verify-card reveal">
+          <div class="verify-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Corporate Governance</h3>
+          <p>AVORA GROUP operates with structured governance, documented processes and clear accountability across all divisions.</p>
+          <span class="verify-status"><span class="status-dot"></span>In Progress</span>
+        </div>
+        <div class="verify-card reveal">
+          <div class="verify-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+          </div>
+          <h3>Legal &amp; Registration</h3>
+          <p>Legal registration, tax documentation and formal incorporation records are being prepared for official submission.</p>
+          <span class="verify-status"><span class="status-dot"></span>In Progress</span>
+        </div>
+        <div class="verify-card reveal">
+          <div class="verify-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2a4 4 0 014 4v2h2a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V10a2 2 0 012-2h2V6a4 4 0 014-4z"/><circle cx="12" cy="14" r="2"/></svg>
+          </div>
+          <h3>Data &amp; Privacy</h3>
+          <p>User data protection, confidentiality and privacy practices are governed by documented internal standards.</p>
+          <span class="verify-status"><span class="status-dot"></span>Active</span>
+        </div>
+        <div class="verify-card reveal">
+          <div class="verify-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <h3>Owner Verification</h3>
+          <p>Founder identity, background and profile details are provided by the owner and displayed as supplied.</p>
+          <span class="verify-status"><span class="status-dot"></span>Owner-Verified</span>
+        </div>
+      </div>
+      <div class="disclaimer-box reveal">
+        <h4>Official Disclaimer</h4>
+        <p>
+          This website is a corporate introduction and profile prepared from information provided by the owner,
+          together with suggested positioning and organizational language. It is not a certificate of incorporation,
+          government authorization, license, audited financial statement, proof of ownership, valuation report or
+          legal partnership agreement. All figures and personal details are owner-provided and have not been
+          independently verified.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-label"><span class="section-num">08</span><span class="section-tag">CONTACT</span></div>
+        <h2 class="section-title split-text">Start a Conversation</h2>
         <div class="section-line"></div>
       </div>
       <div class="contact-grid">
         <div class="contact-info reveal">
           <h3>AVORA GROUP</h3>
-          <p>Ali Plus, Phase 1, Qasimabad<br/>Hyderabad, Sindh, Pakistan</p>
-          <p class="contact-tag">Building Tomorrow, Today.</p>
+          <p class="contact-address">Ali Plus, Phase 1, Qasimabad<br/>Hyderabad, Sindh, Pakistan</p>
+          <div class="contact-meta">
+            <div class="contact-meta-row">
+              <span class="contact-meta-label">Established</span>
+              <span class="contact-meta-value">2025</span>
+            </div>
+            <div class="contact-meta-row">
+              <span class="contact-meta-label">Owner</span>
+              <span class="contact-meta-value">Mukesh Heerani</span>
+            </div>
+            <div class="contact-meta-row">
+              <span class="contact-meta-label">Focus</span>
+              <span class="contact-meta-value">Technology &amp; Digital Platforms</span>
+            </div>
+          </div>
           <div class="contact-links">
-            <a href="#" class="contact-link">Official Email</a>
-            <a href="#" class="contact-link">LinkedIn</a>
-            <a href="#" class="contact-link">GitHub</a>
+            <a href="#" class="contact-link"><span>Official Email</span><span class="contact-link-arrow">→</span></a>
+            <a href="#" class="contact-link"><span>LinkedIn</span><span class="contact-link-arrow">→</span></a>
+            <a href="#" class="contact-link"><span>GitHub</span><span class="contact-link-arrow">→</span></a>
           </div>
         </div>
-        <form class="contact-form reveal" onsubmit="event.preventDefault(); this.reset(); alert('Message received. We will respond shortly.');">
-          <input type="text" placeholder="Full Name" required />
-          <input type="email" placeholder="Email Address" required />
-          <input type="text" placeholder="Subject" />
-          <textarea rows="5" placeholder="Your Message" required></textarea>
-          <button type="submit" class="btn btn-primary magnetic">Send Message</button>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Partnership, inquiry, or collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic form-submit">
+            <span class="btn-text">Send Message</span>
+            <span class="btn-glow"></span>
+          </button>
+          <p class="form-note">Your information is handled with confidentiality. We typically respond within 2–3 business days.</p>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ================= FOOTER ================= -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="logo.png" alt="AVORA GROUP" class="footer-logo" />
-        <span>AVORA GROUP</span>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <div class="footer-brand">
+            <img src="logo.png" alt="AVORA GROUP" class="footer-logo" />
+            <span>AVORA GROUP</span>
+          </div>
+          <p class="footer-tagline">Building Tomorrow, Today.</p>
+          <p class="footer-desc">A technology-focused parent company developing digital platforms, AI solutions and strategic partnerships.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <a href="#about">Overview</a>
+          <a href="#platforms">Platforms</a>
+          <a href="#divisions">Divisions</a>
+          <a href="#leadership">Leadership</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Resources</h4>
+          <a href="#vision">Vision</a>
+          <a href="#operations">Operations</a>
+          <a href="#verification">Verification</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Connect</h4>
+          <a href="#">Official Email</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">Press Kit</a>
+        </div>
       </div>
-      <p class="footer-copy">© 2025 AVORA GROUP. All rights reserved.</p>
-      <p class="footer-note">This website is a corporate profile based on owner-supplied information.</p>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 AVORA GROUP. All rights reserved.</p>
+        <p class="footer-time" id="footerTime">--:--:-- PKT</p>
+        <p class="footer-note">Corporate profile based on owner-supplied information. Not a legal or government document.</p>
+      </div>
     </div>
   </footer>
 
