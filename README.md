@@ -1,23 +1,34 @@
-# AVORA GROUP — Official Website
+# AVORA GROUP — Official Corporate Website
 
-Premium corporate website for AVORA GROUP.
+Premium, fully animated, enterprise-grade corporate website for AVORA GROUP.
 
-## Stack
-- HTML5
-- CSS3 (custom, no frameworks)
-- Vanilla JavaScript
+## Files
+- `index.html` — Main page
+- `style.css` — All styles
+- `script.js` — All interactions
+- `logo.png` — Company logo (upload)
+- `founder.png` — Founder photo (upload)
 
-## Setup
-1. Upload `logo.png` in the root directory.
-2. Ensure `index.html`, `style.css`, `script.js`, and `logo.png` are in the same folder.
-3. Open `index.html` or host via GitHub Pages.
+## Setup on GitHub Pages
+1. Create repo `avora-group-website`
+2. Upload all files including `logo.png` and `founder.png`
+3. Settings → Pages → Deploy from branch → `main` / `root`
+4. Site live at `https://<username>.github.io/avora-group-website/`
 
 ## Features
-- Fully animated premium UI
-- Particle background, cursor glow
-- Typewriter hero tagline
-- Scroll reveal, 3D tilt cards
-- Magnetic buttons, orbit rings
+- Preloader with progress + percent
+- Custom cursor (dot + ring)
+- Scroll progress bar
+- Particle network canvas
+- Side navigation dots with section tracking
+- Fullscreen hero with animated mesh + orbit rings
+- Typewriter tagline
+- Marquee ticker of platforms
+- Number counter animations
+- Magnetic buttons + 3D tilt cards
+- Founder photo with verified badge
+- Verification / governance section
+- Live PKT clock in footer
 - Fully responsive
 
 ## License
